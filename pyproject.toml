@@ -22,7 +22,7 @@ dependencies = [
     "pandas",
     "requests",
     "lxml",
-    "urllib3==1.26.6",
+    "urllib3",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
