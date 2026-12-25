@@ -20,7 +20,7 @@ def trim_mean(arr: np.array, percent: int) -> float:
     """
     n = len(arr)
     k = int(round(n * (float(percent) / 100) / 2))
-    return np.mean(arr[k + 1 : n - k])
+    return np.mean(arr[k : n - k])
 
 
 def calculate_average_section_thickness(
